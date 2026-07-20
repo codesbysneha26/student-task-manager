@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+     <header>
+    <h1>📚 Student Task Manager</h1>
+    <p>Manage your daily study tasks easily</p>
+
+    <p id="currentDate"></p>
+
+</header>
+
+    <!-- Dashboard -->
+    <section class="dashboard">
+
+        <div class="card">
+            <h2 id="totalTasks">0</h2>
+            <p>Total Tasks</p>
+        </div>
+
+        <div class="card completed">
+            <h2 id="completedTasks">0</h2>
+            <p>Completed</p>
+        </div>
+
+        <div class="card pending">
+            <h2 id="pendingTasks">0</h2>
+            <p>Pending</p>
+        </div>
+
+    </section>
+
+    <section class="progress-section">
+
+    <h3>Task Progress</h3>
+
+    <div class="progress-bar">
+
+        <div id="progressFill"></div>
+
+    </div>
+
+    <p id="progressText">0% Completed</p>
+
+</section> 
+
+    <!-- Task Form -->
+    <section class="task-form">
+
+        <input
+            type="text"
+            id="taskTitle"
+            placeholder="Enter Task Title">
+
+        <textarea
+            id="taskDescription"
+            placeholder="Task Description"></textarea>
+
+        <input
+            type="date"
+            id="dueDate">
+
+        <select id="priority">
+
+            <option value="High">High Priority</option>
+            <option value="Medium">Medium Priority</option>
+            <option value="Low">Low Priority</option>
+
+        </select>
+
+        <select id="category">
+
+    <option value="Study">📚 Study</option>
+
+    <option value="Assignment">📝 Assignment</option>
+
+    <option value="Project">💻 Project</option>
+
+    <option value="Exam">📖 Exam</option>
+
+</select>
+
+        <button id="addTaskBtn">
+            Add Task
+        </button>
+
+    </section>
+
+    <!-- Search -->
+
+    <section class="search-box">
+
+        <input
+            type="text"
+            id="searchTask"
+            placeholder="Search Task...">
+
+    </section>
+
+    <div class="filters">
+
+    <button id="allBtn">All</button>
+
+    <button id="pendingBtn">Pending</button>
+
+    <button id="completedBtn">Completed</button>
+
+</div>
+
+    <!-- Task List -->
+
+    <section>
+
+        <div id="taskList">
+
+        </div>
+
+    </section>
+
+    <div id="toast"></div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
